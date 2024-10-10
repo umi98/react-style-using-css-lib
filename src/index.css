@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #0D0D0D;
+  padding: 30px;
+}
+.navbar {
+  background-color: #1f2937;
+  border-bottom: 3px solid #3b82f6;
+  height: 60px;
+}
+.navbar-item:hover {
+  background-color: #3b82f6;
+  color: #fff;
+  height: 100%;
+}
+.navbar-link{
+  color: #fff;
+  display: flex;
+  align-items: center; /* Center the text vertically */
+  height: 100%;        /* Full height of the navbar */
+  padding: 0 15px;     /* Horizontal padding for space */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition */
+  text-decoration: none;
+}
+/* .navbar-link:hover{
+  background-color: #3b82f6;
+  height: 100%;
+  color: #fff;
+} */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;     /* Make the layout take full viewport height */
+}
+
+.container {
+  padding: 10px 20px;
+  color: #fff;
+  margin: auto;
+  flex: 1;
+}
+
+.footer {
+  background-color: #1f2937;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+/* Responsive styles for navbar links */
+@media (max-width: 640px) { /* Tailwind's sm breakpoint */
+  .navbar-link {
+    padding: 0 10px; /* Less padding on small screens */
+  }
+}
+
+@media (min-width: 640px) {
+  .navbar-link {
+    padding: 0 15px; /* Default padding on small screens and up */
+  }
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Make the layout take full viewport height */
+}
+
+.container {
+  padding: 10px 20px;
+  color: #fff;
+  margin: auto;
+  flex: 1;
+}
+.form-input {
+  color: #000;
+  padding: 3px;
+  margin-bottom: 5px;
+}
+.form-btn {
+  padding: 3px 5px;
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+/* Responsive styles for the container */
+@media (max-width: 768px) { /* Tailwind's md breakpoint */
+  .container {
+    padding: 5px 10px; /* Less padding on medium screens */
+  }
+}
+
+.footer {
+  background-color: #1f2937;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+/* Responsive styles for the footer */
+@media (max-width: 640px) { /* Tailwind's sm breakpoint */
+  .footer {
+    padding: 0.5rem 0; /* Less padding on small screens */
+  }
+}
